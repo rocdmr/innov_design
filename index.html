@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Innov Design — Votre villa ou duplex</title>
+<meta name="description" content="Dossier de conception et visuels 3D pour villa ou duplex. Demandez votre étude de projet.">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;500&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#D1D3D1;--or:#BB860B;--ink:#222422}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:1rem/1.6 Figtree,system-ui,sans-serif;padding-bottom:5.5rem}
+h1,h2,h3{font-family:Jost,system-ui,sans-serif;font-weight:300;line-height:1.15;margin:0 0 .7em}
+h1{font-size:clamp(2rem,6vw,3.4rem)}h2{font-size:clamp(1.6rem,4vw,2.2rem)}h3{font-size:1.2rem;font-weight:500;margin-bottom:.2em}
+.w{max-width:62rem;margin:auto;padding-left:1.25rem;padding-right:1.25rem}
+section{padding-top:3.5rem;padding-bottom:3.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:1rem;padding-bottom:1rem}
+.logo{height:48px;min-width:140px;display:flex;align-items:center;font:500 1.25rem Jost,sans-serif}
+.logo img{height:48px;max-width:180px;object-fit:contain}
+.btn{display:inline-block;background:var(--or);color:#111;border:0;border-radius:2px;padding:.95rem 1.4rem;font:600 1rem Figtree,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.cols{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));align-items:center}
+.photo{position:relative;margin:0;aspect-ratio:4/3;background:var(--g);display:grid;place-items:center}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 1.5rem}
+li{padding:.8rem 0;border-bottom:1px solid var(--g)}
+.bonus{border-left:4px solid var(--or);padding-left:1.25rem}
+.soft{background:#f3f4f3}
+form{max-width:32rem;margin:auto;background:#fff;padding:1.25rem;border:1px solid var(--g)}
+label,legend{display:block;font-weight:600;margin-bottom:.3rem;padding:0}
+input[type=text],input[type=tel]{width:100%;font:inherit;padding:.85rem;border:1px solid var(--g);border-radius:2px;margin-bottom:1rem}
+fieldset{border:0;padding:0;margin:0 0 1rem;display:flex;gap:.5rem}
+.opt{flex:1;font-weight:400;margin:0}
+.opt input{position:absolute;opacity:0}
+.opt span{display:flex;align-items:center;justify-content:center;height:100%;min-height:48px;border:1px solid var(--g);border-radius:2px;text-align:center}
+.opt input:checked+span{border:2px solid var(--or);background:#bb860b1f;font-weight:600}
+.opt input:focus-visible+span,:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.consent{display:flex;gap:.6rem;font-weight:400;font-size:.85rem}
+form .btn{width:100%}
+.trap{position:absolute;left:-9999px}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:.6rem;justify-content:flex-end;background:#fff;border-top:1px solid var(--g);padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom,0px))}
+.bar .btn{flex:1;max-width:18rem}
+.wa{background:#fff;color:var(--ink);border:2px solid var(--or)}
+#merci{min-height:100vh;display:grid;place-content:center;justify-items:center;text-align:center;padding:2rem}
+[hidden]{display:none!important}
+.prix{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1rem}
+.prix>div{border:1px solid var(--g);padding:.7rem}
+.prix b{display:block;font-size:1.3rem}
+.walink{color:var(--ink);text-decoration:underline;font-size:.9rem;align-self:center}
+.hero .photo{aspect-ratio:4/5;width:100%;max-width:28rem;justify-self:center}
+.paire{grid-column:1/-1;display:grid;gap:.5rem;align-items:center}
+.paire .portrait{aspect-ratio:9/16;width:100%;max-width:22rem;justify-self:center}
+.rendus{display:grid;gap:.5rem}
+@media(min-width:700px){.paire{grid-template-columns:1fr 1fr}.paire .portrait{justify-self:end}}
+.photo img.plan{object-fit:contain;background:#fff}
+.promo{margin:0;background:var(--or);color:#111;text-align:center;padding:.6rem 1rem;font-weight:600}
+.tag{display:inline-block;margin:0 0 .8rem;border:2px solid var(--or);padding:.15rem .7rem;font-weight:600;font-size:.9rem}
+@media(max-width:699px){.hero figure{order:-1}}
+figcaption{position:absolute;left:0;bottom:0;background:#fff;padding:.3rem .7rem;font-size:.85rem}
+</style>
+<script>
+// PIXEL META : collez l'identifiant (chiffres) entre les guillemets
+const PIXEL_ID = "";
+if (PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', PIXEL_ID);
+  fbq('track', 'PageView');
+}
+</script>
+</head>
+<body>
+<div id="page">
+<p class="promo offre">Promotion de fin d’année · −30 % et 2 images 3D intérieures offertes, pour toute commande confirmée jusqu’au 5 janvier 2027</p>
+<header class="w">
+  <div class="logo"><img src="logo.png" alt="Innov Design" onerror="this.replaceWith('Innov Design')"></div>
+</header>
+
+<section class="w cols hero" style="padding-top:1.5rem">
+  <div>
+    <h1 id="accroche">Voyez votre future maison avant de poser le premier parpaing.</h1>
+    <p>Dossier de conception pour villa plain-pied ou duplex, avec visuels 3D extérieurs.</p>
+    <a class="btn" href="#projet">Demander mon étude de projet</a>
+    <div id="tarif">
+      <div class="prix">
+        <div>Villa plain-pied<br>à partir de<b>95 000 FCFA</b><small>Prix promo, au lieu d’environ 135 700 FCFA</small></div>
+        <div>Duplex<br>à partir de<b>135 000 FCFA</b><small>Prix promo, au lieu d’environ 192 900 FCFA</small></div>
+      </div>
+      <p><small>Selon la taille et la complexité du projet.</small></p>
+    </div>
+  </div>
+  <figure class="photo">Rendu 3D principal<img src="hero.jpg" alt="Rendu 3D Innov Design" onerror="this.remove()"></figure>
+</section>
+
+<section class="soft" id="diaspora" style="padding-top:2rem;padding-bottom:2rem"><div class="w">
+  <h2>Vous construisez au pays depuis l’étranger ? Voyez ce que vous financez.</h2>
+  <p>Les visuels vous montrent votre future maison avant le début des travaux.</p>
+  <a class="btn" href="#projet">Demander mon étude de projet</a>
+</div></section>
+
+<section class="w">
+  <h2>Votre dossier de conception</h2>
+  <p>Une erreur se corrige plus facilement sur un plan que sur un mur.</p>
+  <ul><li>Plans de distribution</li><li>Plan d’implantation</li><li>Plan de masse</li><li>Plan de toiture</li><li>Façades</li><li>Coupes</li><li>Visuels 3D extérieurs</li></ul>
+  <p><strong>Ce dossier sert à visualiser et préparer votre projet. Ce n’est pas un dossier de permis de construire.</strong></p>
+  <div class="bonus offre" style="margin-top:2.5rem">
+    <h3>Offre de fin d’année</h3>
+    <p>Pour toute commande d’un dossier de conception confirmée pendant notre promotion, jusqu’au 5 janvier 2027, bénéficiez gratuitement de deux images 3D de design intérieur pour deux pièces de votre choix.</p>
+  </div>
+  <div class="cols offre">
+    <figure class="photo">Design intérieur 1<img src="interieur1.jpg" alt="Exemple de design intérieur Innov Design" loading="lazy" onerror="this.remove()"></figure>
+    <figure class="photo">Design intérieur 2<img src="interieur2.jpg" alt="Second exemple de design intérieur Innov Design" loading="lazy" onerror="this.remove()"></figure>
+  </div>
+</section>
+
+<section class="soft"><div class="w">
+  <h2>Pourquoi Innov Design ?</h2>
+  <ul style="grid-template-columns:1fr;margin-bottom:2rem">
+    <li><strong>Une conception réfléchie :</strong> des espaces étudiés selon vos besoins.</li>
+    <li><strong>Une visualisation avant construction :</strong> des rendus 3D pour mieux vous projeter.</li>
+    <li><strong>Un accompagnement :</strong> un interlocuteur pour échanger sur votre projet et son évolution.</li>
+  </ul>
+  <p>Ces visuels sont des exemples : votre projet est étudié selon vos besoins.</p>
+  <div class="cols">
+    <div class="paire">
+      <figure class="photo portrait">Plan du projet<img class="plan" src="avant.jpg" alt="Plan d’un projet Innov Design" loading="lazy" onerror="this.remove()"><figcaption>Le plan</figcaption></figure>
+      <div class="rendus">
+        <figure class="photo">Image 3D, vue 1<img src="apres.jpg" alt="Première image 3D du même projet" loading="lazy" onerror="this.remove()"><figcaption>Image 3D · vue 1</figcaption></figure>
+        <figure class="photo">Image 3D, vue 2<img src="apres2.jpg" alt="Seconde image 3D du même projet" loading="lazy" onerror="this.remove()"><figcaption>Image 3D · vue 2</figcaption></figure>
+      </div>
+    </div>
+    <figure class="photo proj">Réalisation 2<img src="projet2.jpg" alt="Réalisation Innov Design" loading="lazy" onerror="this.remove()"></figure>
+    <figure class="photo proj">Réalisation 3<img src="projet3.jpg" alt="Réalisation Innov Design" loading="lazy" onerror="this.remove()"></figure>
+  </div>
+</div></section>
+
+<section class="w">
+  <figure id="temoin" hidden style="margin:0 0 2.5rem"><img alt="" width="72" height="72" style="border-radius:50%;object-fit:cover"><blockquote style="margin:.5rem 0"></blockquote><p></p></figure>
+  <h2>Comment ça se passe</h2>
+  <ol>
+    <li><strong>Vous envoyez votre demande.</strong> Vous remplissez le formulaire sur votre projet.</li>
+    <li><strong>Innov Design vous contacte.</strong> Nous échangeons sur vos besoins, votre terrain et vos attentes.</li>
+    <li><strong>Nous définissons la prestation.</strong> Le contenu du dossier, les conditions et le délai sont précisés.</li>
+    <li><strong>Votre projet prend forme.</strong> Après validation de la commande, la conception est réalisée comme convenu.</li>
+  </ol>
+  <dl id="reperes"></dl>
+</section>
+
+<section class="w" id="projet">
+  <h2 style="text-align:center">Parlez-nous de votre projet</h2>
+  <form id="f">
+    <label for="nom">Nom et prénom</label><input id="nom" type="text" name="Nom" autocomplete="name" required>
+    <label for="tel">Téléphone</label><input id="tel" type="tel" name="Téléphone" autocomplete="tel" placeholder="6XX XX XX XX ou +indicatif" pattern="\+?[0-9 ]{9,18}" title="Au moins 9 chiffres" required>
+    <label for="ville">Ville du terrain (ou ville souhaitée)</label><input id="ville" type="text" name="Ville du terrain" autocomplete="off" required>
+    <legend>Type de projet</legend>
+    <fieldset aria-label="Type de projet"><label class="opt"><input type="radio" name="Projet" value="Villa plain-pied" required><span>Villa plain-pied</span></label><label class="opt"><input type="radio" name="Projet" value="Duplex"><span>Duplex</span></label></fieldset>
+    <legend>Avez-vous déjà un terrain ?</legend>
+    <fieldset aria-label="Terrain"><label class="opt"><input type="radio" name="Terrain" value="Oui" required><span>Oui</span></label><label class="opt"><input type="radio" name="Terrain" value="Non"><span>Non</span></label></fieldset>
+    <legend>Quand souhaitez-vous démarrer ?</legend>
+    <fieldset aria-label="Démarrage"><label class="opt"><input type="radio" name="Démarrage" value="0-3 mois" required><span>0–3 mois</span></label><label class="opt"><input type="radio" name="Démarrage" value="3-6 mois"><span>3–6 mois</span></label><label class="opt"><input type="radio" name="Démarrage" value="Plus tard"><span>Plus tard</span></label></fieldset>
+    <input class="trap" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="consent"><input type="checkbox" name="Consentement" value="Oui" required><span>J’accepte d’être recontacté et que mes informations soient traitées à cette fin par Innov Design et son service d’envoi.</span></label>
+    <button class="btn">Demander mon étude de projet</button>
+    <p id="msg" role="status"></p>
+    <p style="text-align:center"><a class="walink" data-wa>Une question ? Écrivez-nous sur WhatsApp</a></p>
+  </form>
+</section>
+
+<nav class="bar"><a class="walink" data-wa>Une question ?<br>WhatsApp</a><a class="btn" href="#projet">Demander mon étude de projet</a></nav>
+</div>
+
+<main id="merci" hidden>
+  <h1 tabindex="-1">Merci, votre demande est envoyée</h1>
+  <p>Un conseiller Innov Design prendra contact avec vous.</p>
+  <a class="walink" data-wa>Une question ? Écrivez-nous sur WhatsApp</a>
+</main>
+
+<script>
+// À REMPLIR avec des informations vraies. Ce qui reste vide ne s'affiche pas.
+const INFOS = {
+  retouches: "",
+  projets: ["", ""],  // "Ville · Rendu 3D" ou "Ville · Construit"
+  temoignage: { texte: "", nom: "", photo: "" }  // avec l'accord du client
+};
+const el = id => document.getElementById(id);
+document.querySelectorAll("[data-wa]").forEach(a => a.addEventListener("click", () => { if (window.fbq) fbq("track", "Contact"); }));
+[["Retouches", INFOS.retouches]].forEach(([t, v]) => {
+  if (v) el("reperes").insertAdjacentHTML("beforeend", "<dt><strong>" + t + "</strong></dt><dd>" + v + "</dd>");
+});
+document.querySelectorAll(".proj").forEach((fig, i) => {
+  if (!INFOS.projets[i]) return;
+  const c = document.createElement("figcaption"); c.textContent = INFOS.projets[i]; fig.append(c);
+});
+const T = INFOS.temoignage;
+if (T.texte && T.nom) {
+  const bloc = el("temoin"), img = bloc.querySelector("img");
+  if (T.photo) { img.src = T.photo; img.alt = T.nom; } else img.remove();
+  bloc.querySelector("blockquote").textContent = "« " + T.texte + " »";
+  bloc.querySelector("p").textContent = T.nom; bloc.hidden = false;
+}
+// Fin de l'offre : 5 janvier 2027 à minuit, heure du Cameroun
+if (Date.now() >= Date.parse("2027-01-06T00:00:00+01:00")) {
+  document.querySelectorAll(".offre").forEach(x => x.hidden = true);
+  el("tarif").textContent = "Contactez-nous pour connaître les tarifs en vigueur.";
+}
+// Variantes pour les publicités : ?accroche=2 ou ?diaspora=1
+const q = new URLSearchParams(location.search);
+if (q.has("diaspora")) {
+  el("accroche").textContent = "Vous construisez au pays depuis l’étranger ? Voyez ce que vous financez.";
+  el("diaspora").hidden = true;
+} else if (q.get("accroche") === "2") {
+  el("accroche").textContent = "Votre future villa ou votre duplex mérite une conception à la hauteur de votre vision.";
+}
+const wa = "https://wa.me/237641638018?text=" + encodeURIComponent("Bonjour Innov Design, je souhaite parler de mon projet de villa ou duplex.");
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa; a.target = "_blank"; a.rel = "noopener"; });
+const f = document.getElementById("f"), msg = document.getElementById("msg");
+f.addEventListener("submit", async e => {
+  e.preventDefault();
+  const b = f.querySelector("button");
+  b.disabled = true; msg.textContent = "Envoi en cours…";
+  const data = Object.fromEntries(new FormData(f));
+  data._subject = "Nouvelle demande : " + data.Projet + " – " + data["Ville du terrain"];
+  data._template = "table";
+  try {
+    const r = await fetch("https://formsubmit.co/ajax/innovdesign0@gmail.com", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(data)
+    });
+    const j = await r.json();
+    if (String(j.success) !== "true") throw 0;
+    if (window.fbq) fbq("track", "Lead");
+    document.getElementById("page").hidden = true;
+    document.getElementById("merci").hidden = false;
+    scrollTo(0, 0);
+    document.querySelector("#merci h1").focus();
+  } catch {
+    b.disabled = false;
+    msg.textContent = "Votre demande n’est pas partie. Réessayez ou écrivez-nous sur WhatsApp.";
+  }
+});
+</script>
+</body>
+</html>
