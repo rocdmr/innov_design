@@ -211,30 +211,28 @@ if (q.has("diaspora")) {
 }
 const wa = "https://wa.me/237641638018?text=" + encodeURIComponent("Bonjour Innov Design, je souhaite parler de mon projet de villa ou duplex.");
 document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa; a.target = "_blank"; a.rel = "noopener"; });
+// COLLEZ ICI l'adresse de l'application Web (elle finit par /exec)
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbyKoXLY-Hc8wRm8AgEMuPpXQLACNHtOVcyeX6rkjPWT4rZkDpzJSpA0nV-3DxkWp3Zg/exec";
 const f = document.getElementById("f"), msg = document.getElementById("msg");
 f.addEventListener("submit", async e => {
   e.preventDefault();
   const b = f.querySelector("button");
   b.disabled = true; msg.textContent = "Envoi en cours…";
-  const data = Object.fromEntries(new FormData(f));
-  data._subject = "Nouvelle demande : " + data.Projet + " – " + data["Ville du terrain"];
-  data._template = "table";
   try {
-    const r = await fetch("https://formsubmit.co/ajax/innovdesign0@gmail.com", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(data)
-    });
+    if (!ENDPOINT) throw new Error("formulaire pas encore relié");
+    const r = await fetch(ENDPOINT, { method: "POST", body: new URLSearchParams(new FormData(f)) });
     const j = await r.json();
-    if (String(j.success) !== "true") throw 0;
+    if (!j.ok) throw new Error("refus du script");
     if (window.fbq) fbq("track", "Lead");
     document.getElementById("page").hidden = true;
     document.getElementById("merci").hidden = false;
     scrollTo(0, 0);
     document.querySelector("#merci h1").focus();
-  } catch {
+  } catch (err) {
     b.disabled = false;
     msg.textContent = "Votre demande n’est pas partie. Réessayez ou écrivez-nous sur WhatsApp.";
+    // Diagnostic : ajouter ?test=1 à l'adresse pour voir la raison
+    if (new URLSearchParams(location.search).has("test")) msg.textContent += " [" + err.message + "]";
   }
 });
 </script>
